@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./calc.css">
+    <script src="./calc.js"></script>
+</head>
+<body>
+    <div class="calculator">
+        <p id="abc"></p>
+    <input type="text" id="result"><br><br><br>
+        <div class="buttons">
+            <button onclick="c1.clearAll('')" class="spe">AC</button>
+            <button  onclick="c1.clearLast('')" class="spe">⌫</button>
+            <button onclick="c1.plusOrMinus('')"class="spe">+/-</button>
+            <button  onclick="c1.display('/')"class="spe">/</button>
+            <button  onclick="c1.display('7')">7</button>
+            <button  onclick="c1.display('8')">8</button>
+            <button  onclick="c1.display('9')">9</button>
+            <button  onclick="c1.display('*')"class="spe">*</button>
+            <button  onclick="c1.display('4')">4</button>
+            <button  onclick="c1.display('5')">5</button>
+            <button  onclick="c1.display('6')">6</button>
+            <button  onclick="c1.display('-')"class="spe">-</button>
+            <button  onclick="c1.display('1')">1</button>
+            <button  onclick="c1.display('2')">2</button>
+            <button  onclick="c1.display('3')">3</button>
+            <button  onclick="c1.display('+')"class="spe">+</button>
+            <button onclick="c1.display('%')">%</button>
+            <button  onclick="c1.display('0')">0</button>
+            <button onclick="c1.display('.')">.</button>
+            <button  onclick="c1.calculate('')" style="background-color: rgb(46, 134, 193);">=</button>
+        </div>
+    </div>
+</body>
+</html>
